@@ -1,0 +1,23 @@
+components/Footer/Footer.module.css
+  12058eb82c8d0627 75-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.6",
+  "base_commit_sha": "eda8166933c8f5416cff4cb0318df3d0ee6fcda0",
+  "prompts": {
+    "12058eb82c8d0627": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ca4ae-1d2b-7250-87e7-a066c8eaa847",
+        "model": "gpt-5.3-codex"
+      },
+      "human_author": "ThomasNow Productions <thomasnowprod@proton.me>",
+      "messages": [],
+      "total_additions": 6,
+      "total_deletions": 0,
+      "accepted_lines": 6,
+      "overriden_lines": 0
+    }
+  }
+}
