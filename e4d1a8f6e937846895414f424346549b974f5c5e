@@ -1,0 +1,37 @@
+app/globals.css
+  12058eb82c8d0627 1-45,48-50
+components/Badge.tsx
+  12058eb82c8d0627 10,13
+components/Footer/Footer.module.css
+  12058eb82c8d0627 2-3,40
+components/Search/Search.module.css
+  12058eb82c8d0627 8,27,32,37,42,47,51,55,59,63,67,71
+components/Filter.module.css
+  12058eb82c8d0627 8-9,11,26-27,31
+components/List/List.module.css
+  12058eb82c8d0627 52-53,103,116
+components/PressCoverage.module.css
+  12058eb82c8d0627 33
+app/page.tsx
+  12058eb82c8d0627 1,54-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.6",
+  "base_commit_sha": "e4d1a8f6e937846895414f424346549b974f5c5e",
+  "prompts": {
+    "12058eb82c8d0627": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ca4ae-1d2b-7250-87e7-a066c8eaa847",
+        "model": "gpt-5.3-codex"
+      },
+      "human_author": "ThomasNow Productions <thomasnowprod@proton.me>",
+      "messages": [],
+      "total_additions": 92,
+      "total_deletions": 39,
+      "accepted_lines": 84,
+      "overriden_lines": 0
+    }
+  }
+}
